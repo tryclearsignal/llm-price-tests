@@ -17,6 +17,12 @@ For one request with **100,000 cached input tokens**, 1,000 new ones and 1,000 o
 
 On Opus the new input costs $0.004, the hit $0.020 and the answer $0.020. Check both the number shown by the cost command and the price used while running. The [constructor](https://github.com/yologdev/yoyo-evolve/blob/4ec6bb9d801bf8ac2e02205004e43c4aca195477/src/agent_builder.rs#L814-L837) can give the older family preset a new name after it already has a price.
 
+## Should I turn off Gemini 4 cache writes on January 12?
+
+Two jobs have the same 25% cache hit rate. With writes off, one costs $20 more and the other saves $75. [Check why](gemini-cache/en.md) or try the [CSV](gemini-cache/examples.csv). The examples use Gemini Carbon Standard and Google's announced January 12, 2027 rates. The December check accounts for both `cachedContentTokenCount` and `thoughtsTokenCount`.
+
+[Gemini 4 のキャッシュ書き込みと料金を試算する](gemini-cache/) · [日本語版 Excel](gemini-cache/gemini-cache.xlsx)
+
 ## Test your estimator offline
 
 [12 cases with expected dollar amounts](cases.json) · [48 rows with sources](triage.csv) · [Optional local checker](check.py)
