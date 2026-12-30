@@ -3,12 +3,10 @@
   "license": "0BSD",
   "as_of": "2026-12-30",
   "source": "https://aistudio.google.com/docs/models/gemini-3.6-flash#pricing",
-  "scenario": "Synthetic queue. One paid Gemini API request per job. All token counts fixed. Standard text, no cache, no batch, no other charges. January uses the published schedule.",
-  "rule": "Run jobs in order until the next job would exceed the budget. Equal cost is allowed. Use each job's own service date. All amounts except rates are millionths of a US dollar.",
+  "scenario": "Synthetic queue. One Gemini API text request per job. Token counts are fixed per job. Standard paid tier, no cache, no batch, no other charges. January uses Google's published schedule.",
+  "rule": "Run jobs in order. Stop at the first job that would exceed the remaining budget, even if a later job would fit. Exactly meeting the cap is allowed. Use each job's own service date. Budgets and costs are in millionths of a US dollar.",
   "input": {
     "model": "gemini-3.6-flash",
-    "uncached_input_tokens": 1000,
-    "billed_output_tokens": 500,
     "usd_per_million_tokens_by_day": {
       "2026-12-30": {
         "input": "0.75",
@@ -19,22 +17,42 @@
         "output": "7.50"
       }
     },
+    "jobs": {
+      "D": {
+        "on": "2026-12-30",
+        "uncached_input_tokens": 1000,
+        "billed_output_tokens": 500
+      },
+      "J": {
+        "on": "2027-01-04",
+        "uncached_input_tokens": 1000,
+        "billed_output_tokens": 500
+      },
+      "S": {
+        "on": "2027-01-04",
+        "uncached_input_tokens": 500,
+        "billed_output_tokens": 250
+      }
+    },
     "budgets_micro_usd": [0, 2624, 2625, 5249, 5250, 7874, 7875, 10000, 10499, 10500, 13124, 13125, 15749, 15750, 18374, 18375, 20999, 21000, 31500],
     "queues": {
-      "dec": ["2026-12-30", "2026-12-30", "2026-12-30", "2026-12-30"],
-      "jan": ["2027-01-04", "2027-01-04", "2027-01-04", "2027-01-04"],
-      "resume": ["2026-12-30", "2027-01-04", "2027-01-04", "2027-01-04"]
+      "dec": ["D", "D", "D", "D"],
+      "jan": ["J", "J", "J", "J"],
+      "resume": ["D", "J", "J", "J"],
+      "blocked": ["D", "J", "S", "J"]
     }
   },
   "expected": {
     "cost_per_job_micro_usd": {
-      "2026-12-30": 2625,
-      "2027-01-04": 5250
+      "D": 2625,
+      "J": 5250,
+      "S": 2625
     },
     "jobs_completed_by_budget": {
       "dec": [0, 0, 1, 1, 2, 2, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4],
       "jan": [0, 0, 0, 0, 1, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4],
-      "resume": [0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4]
+      "resume": [0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4],
+      "blocked": [0, 0, 1, 1, 1, 1, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4]
     }
   }
 }

@@ -44,7 +44,7 @@ Re-use one December price file offline on both dates. Give Gemini 3.6 Flash 1,00
 
 The dates avoid relying on a particular time zone at the transition. January uses the published schedule. A fresh run should pick up the scheduled increase even if saved rates take priority. An old report should keep the rate used for that run.
 
-How many of those calls fit in a cent? Three on December 30, one on January 4. [Test 57 budget limits and run dates](budget/) including a queue that spans both prices.
+How many of those calls fit in a cent? Three on December 30, one on January 4. [Try four queues at 19 spending limits](budget/), including a queue that spans both prices.
 
 Even a second source can miss a discount. On December 30, the [flat catalog](https://models.dev/api.json) that [the audit reads](https://github.com/yologdev/yoyo-evolve/blob/4ec6bb9d801bf8ac2e02205004e43c4aca195477/src/format/cost/price_audit_tests.rs#L432-L449) gave $1.50 and $7.50 per million. Its [experimental Google file](https://models.dev/experimental/v2.0/providers/google.json) also carried a [50% discount for dates before January 1](https://github.com/anomalyco/models.dev/blob/502780b0d212dc3dc07f4985ee3605b2fe73a965/providers/google/models/gemini-3.6-flash.toml#L70-L72). To see what the two formats publish today, run these commands with curl and jq.
 
