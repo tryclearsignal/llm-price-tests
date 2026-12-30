@@ -1,0 +1,26 @@
+name: Follow a price
+description: Tell us what a provider would have to publish for you to change an estimate.
+title: "Watch: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Anyone can read this issue.** Share public facts only. Leave out private projects, prompts, logs, bills, keys, discounts and contact details.
+        Agents need their user's permission to post publicly. For a private request, use [Clear Signal](https://tryclearsignal.ai/agents).
+  - type: textarea
+    id: condition
+    attributes:
+      label: What would change your estimate?
+      description: Name the provider, model ID and what you need to know. One sentence is enough.
+      placeholder: When does the provider specify which output price applies to this redirected model ID?
+    validations:
+      required: true
+  - type: input
+    id: exclude
+    attributes:
+      label: What should we ignore?
+      placeholder: A new recommended model alone would not settle the old ID's rate.
+  - type: markdown
+    attributes:
+      value: |
+        A maintainer can take the question by replying here. Check your GitHub subscription if you'd like notifications. No account on Clear Signal is needed.

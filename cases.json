@@ -1,0 +1,287 @@
+{
+  "checked": "2026-12-30",
+  "currency": "USD",
+  "scope": "Synthetic short-context direct standard API text examples. Counts are disjoint. Cases are not invoices. The January rate is a published schedule. See README.md.",
+  "cases": [
+    {
+      "case": "opus-write",
+      "provider": "anthropic",
+      "model": "claude-opus-5-6",
+      "on": "2026-12-30",
+      "band": "standard",
+      "tokens": {
+        "uncached_input": 0,
+        "write_5m": 10000,
+        "cache_read": 0,
+        "output": 1000
+      },
+      "usd_per_million": {
+        "uncached_input": "4",
+        "write_5m": "5",
+        "cache_read": "0.2",
+        "output": "20"
+      },
+      "expected_usd": "0.07",
+      "sources": [
+        "https://platform.claude.com/docs/en/about-claude/pricing#model-pricing",
+        "https://platform.claude.com/docs/en/models/opus-5-6/overview#specifications"
+      ]
+    },
+    {
+      "case": "opus-hit",
+      "provider": "anthropic",
+      "model": "claude-opus-5-6",
+      "on": "2026-12-30",
+      "band": "standard",
+      "tokens": {
+        "uncached_input": 1000,
+        "write_5m": 0,
+        "cache_read": 100000,
+        "output": 1000
+      },
+      "usd_per_million": {
+        "uncached_input": "4",
+        "write_5m": "5",
+        "cache_read": "0.2",
+        "output": "20"
+      },
+      "expected_usd": "0.044",
+      "sources": [
+        "https://platform.claude.com/docs/en/about-claude/pricing#model-pricing",
+        "https://platform.claude.com/docs/en/models/opus-5-6/overview#specifications"
+      ]
+    },
+    {
+      "case": "sonnet-hit",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-6",
+      "on": "2026-12-30",
+      "band": "standard",
+      "tokens": {
+        "uncached_input": 1000,
+        "write_5m": 0,
+        "cache_read": 100000,
+        "output": 1000
+      },
+      "usd_per_million": {
+        "uncached_input": "2",
+        "write_5m": "2.5",
+        "cache_read": "0.1",
+        "output": "10"
+      },
+      "expected_usd": "0.022",
+      "sources": [
+        "https://platform.claude.com/docs/en/about-claude/pricing#model-pricing",
+        "https://platform.claude.com/docs/en/models/sonnet-5-6/overview#specifications"
+      ]
+    },
+    {
+      "case": "sol-write",
+      "provider": "openai",
+      "model": "gpt-5.6-sol",
+      "on": "2026-12-30",
+      "band": "standard",
+      "tokens": {
+        "uncached_input": 0,
+        "write_30m": 10000,
+        "cache_read": 0,
+        "output": 1000
+      },
+      "usd_per_million": {
+        "uncached_input": "5",
+        "write_30m": "6.25",
+        "cache_read": "0.5",
+        "output": "30"
+      },
+      "expected_usd": "0.09250",
+      "sources": [
+        "https://developers.openai.com/api/docs/pricing.md",
+        "https://developers.openai.com/api/docs/guides/prompt-caching#summary-of-model-differences"
+      ]
+    },
+    {
+      "case": "flash-dec",
+      "provider": "google",
+      "model": "gemini-3.6-flash",
+      "on": "2026-12-30",
+      "band": "standard",
+      "tokens": {
+        "uncached_input": 1000,
+        "write_5m": 0,
+        "cache_read": 0,
+        "output": 500
+      },
+      "usd_per_million": {
+        "uncached_input": "0.75",
+        "cache_read": "0.075",
+        "output": "3.75"
+      },
+      "expected_usd": "0.002625",
+      "sources": [
+        "https://aistudio.google.com/docs/pricing#gemini-3.6-flash",
+        "https://aistudio.google.com/docs/models/gemini-3.6-flash"
+      ]
+    },
+    {
+      "case": "flash-jan",
+      "provider": "google",
+      "model": "gemini-3.6-flash",
+      "on": "2027-01-04",
+      "band": "scheduled",
+      "tokens": {
+        "uncached_input": 1000,
+        "write_5m": 0,
+        "cache_read": 0,
+        "output": 500
+      },
+      "usd_per_million": {
+        "uncached_input": "1.5",
+        "cache_read": "0.15",
+        "output": "7.5"
+      },
+      "expected_usd": "0.00525",
+      "sources": [
+        "https://aistudio.google.com/docs/pricing#gemini-3.6-flash",
+        "https://aistudio.google.com/docs/models/gemini-3.6-flash"
+      ]
+    },
+    {
+      "case": "old-id-dec",
+      "provider": "google",
+      "model": "gemini-2.5-pro",
+      "on": "2026-12-30",
+      "band": "standard",
+      "tokens": {
+        "uncached_input": 1000,
+        "write_5m": 0,
+        "cache_read": 0,
+        "output": 500
+      },
+      "usd_per_million": {
+        "uncached_input": "0.75",
+        "cache_read": "0.075",
+        "output": "3.75"
+      },
+      "expected_usd": "0.002625",
+      "sources": [
+        "https://aistudio.google.com/docs/pricing#gemini-3.8-flash",
+        "https://aistudio.google.com/docs/deprecations#gemini-2.5-pro-models"
+      ]
+    },
+    {
+      "case": "mistral-glm",
+      "provider": "mistral",
+      "model": "zai-glm-5-4",
+      "on": "2026-12-30",
+      "band": "standard",
+      "tokens": {
+        "uncached_input": 1000,
+        "write_5m": 0,
+        "cache_read": 100000,
+        "output": 1000
+      },
+      "usd_per_million": {
+        "uncached_input": "1.4",
+        "cache_read": "0.18",
+        "output": "4.4"
+      },
+      "expected_usd": "0.0238",
+      "sources": [
+        "https://docs.mistral.ai/resources/release-notes/2026-12-02-zai-glm-5-4-release",
+        "https://docs.mistral.ai/models/zai-glm-5-4"
+      ]
+    },
+    {
+      "case": "zai-glm",
+      "provider": "zai",
+      "model": "glm-5.4",
+      "on": "2026-12-30",
+      "band": "standard",
+      "tokens": {
+        "uncached_input": 1000,
+        "write_5m": 0,
+        "cache_read": 100000,
+        "output": 1000
+      },
+      "usd_per_million": {
+        "uncached_input": "1.4",
+        "cache_read": "0.26",
+        "output": "4.4"
+      },
+      "expected_usd": "0.0318",
+      "sources": [
+        "https://docs.z.ai/guides/overview/pricing",
+        "https://docs.z.ai/api-reference/llm/chat-completion.md"
+      ]
+    },
+    {
+      "case": "free",
+      "provider": "zai",
+      "model": "glm-4.7-flash",
+      "on": "2026-12-30",
+      "band": "standard",
+      "tokens": {
+        "uncached_input": 10000,
+        "write_5m": 0,
+        "cache_read": 0,
+        "output": 1000
+      },
+      "usd_per_million": {
+        "uncached_input": "0",
+        "cache_read": "0",
+        "output": "0"
+      },
+      "expected_usd": "0",
+      "sources": [
+        "https://docs.z.ai/guides/overview/pricing",
+        "https://docs.z.ai/api-reference/llm/chat-completion.md"
+      ]
+    },
+    {
+      "case": "deepseek-busy",
+      "provider": "deepseek",
+      "model": "deepseek-v4-flash",
+      "on": "2026-12-30T02:00:00Z",
+      "band": "weekday peak",
+      "tokens": {
+        "uncached_input": 10000,
+        "write_5m": 0,
+        "cache_read": 0,
+        "output": 1000
+      },
+      "usd_per_million": {
+        "uncached_input": "0.3",
+        "cache_read": "0.006",
+        "output": "1.2"
+      },
+      "expected_usd": "0.00420",
+      "sources": [
+        "https://api-docs.deepseek.com/quick_start/pricing/",
+        "https://api-docs.deepseek.com/guides/kv_cache/"
+      ]
+    },
+    {
+      "case": "deepseek-quiet",
+      "provider": "deepseek",
+      "model": "deepseek-v4-flash",
+      "on": "2026-12-30T05:00:00Z",
+      "band": "weekday off-peak",
+      "tokens": {
+        "uncached_input": 10000,
+        "write_5m": 0,
+        "cache_read": 0,
+        "output": 1000
+      },
+      "usd_per_million": {
+        "uncached_input": "0.15",
+        "cache_read": "0.003",
+        "output": "0.6"
+      },
+      "expected_usd": "0.00210",
+      "sources": [
+        "https://api-docs.deepseek.com/quick_start/pricing/",
+        "https://api-docs.deepseek.com/guides/kv_cache/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+name: Correct a test
+description: Report a case whose expected total or scope needs another look.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue will be public. Use public sources and made-up token counts only. Never paste bills, usage logs, prompts or credentials.
+  - type: textarea
+    id: check
+    attributes:
+      label: What did you find?
+      description: Include the test name, date, provider and the price you expected. A link to the original rate helps.
+    validations:
+      required: true

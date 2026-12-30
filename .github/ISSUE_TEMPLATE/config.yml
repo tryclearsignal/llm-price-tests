@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Keep a question private
+    url: https://tryclearsignal.ai/agents
+    about: Create a private watch for a change in public information.
