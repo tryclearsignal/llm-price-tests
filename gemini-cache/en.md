@@ -8,12 +8,12 @@ These estimates use the Gemini API, [Gemini Carbon](https://aistudio.google.com/
 
 ## Try two jobs on the same numbers
 
-Suppose your team asks questions about shared documents. Over many requests you send 100 million input tokens including 25 million cache hits, and generate 8 million answer tokens and 2 million thinking tokens. For this example assume all 75 million remaining input tokens would be written. December's total is $505. Fewer eligible writes cut the premium and can change the answer.
+Suppose your team asks questions about shared documents. Over many requests you send 100 million input tokens including 25 million cache hits, and generate 8 million answer tokens and 2 million thinking tokens. Assume 60 million of the remaining 75 million tokens are written and 15 million are billed as ordinary input. December's total is $505. Fewer eligible writes cut the premium and can change the answer.
 
 | Under the proposed rates | Writes on | Writes off | Change if off |
 | --- | ---: | ---: | ---: |
-| A. This job creates all the entries it reuses. Turning off writes loses all the hits. | $580 | $600 | +$20 |
-| B. Another job in this project just created the entries. All hits survive. | $580 | $505 | −$75 |
+| A. This job creates all the entries it reuses. Turning off writes loses all the hits. | $565 | $600 | +$35 |
+| B. Another job in this project just created the entries. All hits survive. | $565 | $505 | −$60 |
 
 The other job costs the same either way, so we left it out. These are two limiting cases with fixed input and output volumes. Your own savings depend on reuse.
 
@@ -28,6 +28,12 @@ USD change when off = (3.80 × L − 1.00 × W) / 1,000,000
 Keep writes if L exceeds 5/19 of W. The denominator in that 26.3% threshold is **written tokens**. A dashboard showing hits divided by total input can't settle the question.
 
 In the workbook, change B16 from 25000000 to 0 to switch from A to B. For your own case clear every blue cell first. Paste whole numbers as values only. Leave unknowns blank. B6 through B9 are total input, candidate tokens, thinking and reads. B15 and B16 are W and L. B20 is the change in dollars if you turn off writes. Negative means cheaper with writes off. 要確認 means a number is missing or inconsistent. There are no macros or automatic price updates.
+
+## What if my logs don't show writes?
+
+Subtracting reads from input gives an upper limit on W. [Google describes cases](https://aistudio.google.com/docs/caching?generate-content=true) where the last 2,050 tokens of a previous request are processed again at the standard rate. Do not count every uncached token as a write.
+
+In A you would lose $95 of read discounts. Even if all 75 million uncached tokens qualified, stopping could save at most $75 in write premiums. **Keeping writes saves at least $20** as long as all 25 million hits depend on this job. In B the most you could save by stopping is $75 and the actual saving is the premium on however many tokens were written. If you also don't know which reads would survive, run both cases before deciding.
 
 ## Recheck a December export
 
