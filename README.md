@@ -33,6 +33,8 @@ printf '%s\n' '{"opus-hit":0.080,"sonnet-hit":0.032}' | python3 -I check.py /dev
 
 The second command should show two differences and exit 1. On any OS, pass the path to a JSON file with your own estimates keyed by case name. Omit unsupported cases. Tolerance is one trillionth of a dollar for decimal conversion.
 
+[Run the test against Pi](pi/). Three consecutive versions disagree about how many jobs fit in $10. The code calls Pi’s own cost function on the bundled model catalog.
+
 ## A fresh download can lose a scheduled change
 
 Re-use one December price file offline on both dates. Give Gemini 3.6 Flash 1,000 uncached input tokens and 500 output tokens at the standard paid tier.
