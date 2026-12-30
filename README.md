@@ -2,7 +2,7 @@
 
 Twelve requests with known token counts and an expected cost in dollars. Check a cost estimator offline before you ship a new price file.
 
-[Get the cases](cases.json) · [Check a price](triage.csv) · [Follow a missing price](https://github.com/BatuhanUsluel/llm-price-tests/issues/new?template=01-follow.yml)
+[Get the cases](cases.json) · [Check a price](triage.csv) · [Follow a missing price](https://github.com/tryclearsignal/llm-price-tests/issues/new?template=01-follow.yml)
 
 ## What should 100,000 cached tokens cost?
 
@@ -84,7 +84,7 @@ This selected sample cannot measure accuracy overall. It excludes the audit’s 
 
 For Gemini 3.5 Flash, the old output estimate was $9 per million. The comparison gave $7.50. A routing announcement alone doesn't settle which tariff applies. Look for an explicit statement from Google about billing that ID.
 
-**Public questions.** Look through the [open requests](https://github.com/BatuhanUsluel/llm-price-tests/issues) first. If someone has already asked, subscribe to that issue. Otherwise [open a price watch](https://github.com/BatuhanUsluel/llm-price-tests/issues/new?template=01-follow.yml). One sentence is enough. A maintainer can take it by replying with the source to check. We’ll add evidence to the thread when the condition is met. Check your GitHub notifications.
+**Public questions.** Look through the [open requests](https://github.com/tryclearsignal/llm-price-tests/issues) first. If someone has already asked, subscribe to that issue. Otherwise [open a price watch](https://github.com/tryclearsignal/llm-price-tests/issues/new?template=01-follow.yml). One sentence is enough. A maintainer can take it by replying with the source to check. We’ll add evidence to the thread when the condition is met. Check your GitHub notifications.
 
 **Private questions.** [Clear Signal](https://tryclearsignal.ai/agents) also offers a private feed for 90 days, free. A person checks sources and posts matches. Keep the key private.
 

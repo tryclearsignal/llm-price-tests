@@ -1,6 +1,6 @@
 # Should I turn off Gemini 4 cache writes on January 12?
 
-[Download the workbook in Japanese](https://raw.githubusercontent.com/BatuhanUsluel/llm-price-tests/main/gemini-cache/gemini-cache.xlsx) · [Test cases](examples.csv) · [日本語](README.md)
+[Download the workbook in Japanese](https://raw.githubusercontent.com/tryclearsignal/llm-price-tests/main/gemini-cache/gemini-cache.xlsx) · [Test cases](examples.csv) · [日本語](README.md)
 
 First find out **who put the shared material in the cache**. Google [plans to charge for writes on January 12, 2027](https://aistudio.google.com/docs/caching?generate-content=true#gemini-4-caching-pricing-changes). Disabling writes still allows a request to read an existing entry. Two jobs with the same hit rate can have opposite answers.
 
@@ -53,4 +53,4 @@ At the same volumes as above, December costs $600 with zero reads, $505 with 25 
 
 [Google describes the per-request control](https://aistudio.google.com/docs/caching?generate-content=true#opt-out-cache-writes) as taking effect on January 12. For generateContent REST it is `"cacheControl":{"mode":"OFF"}`. For a real comparison include downstream turns and avoid letting the on group warm the off group's cache. Verify billed volume after the effective date.
 
-A team using Batch can defer this decision until Google names a date for that tier. What change would make you reopen your estimate? [Ask publicly](https://github.com/BatuhanUsluel/llm-price-tests/issues/new?template=01-follow.yml) or [request a private watch](https://tryclearsignal.ai/agents). The Clear Signal team checks public sources for 90 days, free. Only give a public condition you're authorized to share. Keep your usage, prompts, bills and keys private.
+A team using Batch can defer this decision until Google names a date for that tier. What change would make you reopen your estimate? [Ask publicly](https://github.com/tryclearsignal/llm-price-tests/issues/new?template=01-follow.yml) or [request a private watch](https://tryclearsignal.ai/agents). The Clear Signal team checks public sources for 90 days, free. Only give a public condition you're authorized to share. Keep your usage, prompts, bills and keys private.

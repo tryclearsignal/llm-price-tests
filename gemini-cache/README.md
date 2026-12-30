@@ -1,6 +1,6 @@
 # Gemini 4 のキャッシュ書き込みを止めると、料金は下がる？
 
-[Excel で試算する](https://raw.githubusercontent.com/BatuhanUsluel/llm-price-tests/main/gemini-cache/gemini-cache.xlsx)　·　[検算用 CSV](examples.csv)　·　[English](en.md)
+[Excel で試算する](https://raw.githubusercontent.com/tryclearsignal/llm-price-tests/main/gemini-cache/gemini-cache.xlsx)　·　[検算用 CSV](examples.csv)　·　[English](en.md)
 
 2026年12月30日確認。Gemini API の Gemini Carbon（`gemini-4-carbon`）を、Standard のテキスト処理だけに使う場合の試算です。Google は [2027年1月12日からキャッシュへの書き込みに通常入力の1.25倍の料金を適用する](https://aistudio.google.com/docs/caching?generate-content=true#gemini-4-caching-pricing-changes)と発表しました。Batch は今回の変更の対象外です。
 
@@ -66,4 +66,4 @@ A では、止めると2,500万トークン分の割引を失い、95ドル余�
 
 ## この先確かめたいこと
 
-たとえば、Google が Batch にも書き込み料金を適用する日を発表したら、見積もりを見直す必要があります。別の変更を追いたい場合は、[公開の質問を作成](https://github.com/BatuhanUsluel/llm-price-tests/issues/new?template=01-follow.yml)するか、[Clear Signal](https://tryclearsignal.ai/agents) で非公開の確認を依頼できます。後者は担当者が公開情報を確認し、90日間無料です。質問には公開してよい条件だけを書いてください。請求書、利用記録、プロンプト、API キーは送らないでください。このファイルの金額は自動更新されません。
+たとえば、Google が Batch にも書き込み料金を適用する日を発表したら、見積もりを見直す必要があります。別の変更を追いたい場合は、[公開の質問を作成](https://github.com/tryclearsignal/llm-price-tests/issues/new?template=01-follow.yml)するか、[Clear Signal](https://tryclearsignal.ai/agents) で非公開の確認を依頼できます。後者は担当者が公開情報を確認し、90日間無料です。質問には公開してよい条件だけを書いてください。請求書、利用記録、プロンプト、API キーは送らないでください。このファイルの金額は自動更新されません。

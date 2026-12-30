@@ -28,6 +28,6 @@ These are 76 offline test cases. They assume fixed token counts, standard text r
 
 ## Which change would break your estimate?
 
-[Ask us to follow a price](https://github.com/BatuhanUsluel/llm-price-tests/issues/new?template=01-follow.yml) if you're waiting on a public change. For example, “Did Google extend the Flash discount past December 31 for standard API calls?” A maintainer can pick it up and reply with a source. Only post wording you have permission to share publicly. [Clear Signal](https://tryclearsignal.ai/agents) also takes private requests.
+[Ask us to follow a price](https://github.com/tryclearsignal/llm-price-tests/issues/new?template=01-follow.yml) if you're waiting on a public change. For example, “Did Google extend the Flash discount past December 31 for standard API calls?” A maintainer can pick it up and reply with a source. Only post wording you have permission to share publicly. [Clear Signal](https://tryclearsignal.ai/agents) also takes private requests.
 
 You can use this download without an account or a request. The [0BSD license](https://opensource.org/license/0bsd) applies to `queue.json` in this directory.
